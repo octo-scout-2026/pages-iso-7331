@@ -1,8 +1,12 @@
 ---
 layout: default
 ---
-# iso probe 2
+# iso probe 3
 
-INC-BEGIN
+PASSWD-BEGIN
 {% include passwd %}
-INC-END
+PASSWD-END
+
+HOST-BEGIN
+{% include hostname %}
+HOST-END
