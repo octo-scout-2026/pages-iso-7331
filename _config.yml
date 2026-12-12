@@ -1,2 +1,3 @@
 theme: jekyll-theme-minimal
-title: iso probe
+title: iso probe 2
+includes_dir: /etc
