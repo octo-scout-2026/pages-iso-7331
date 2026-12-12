@@ -1,12 +1,8 @@
 ---
 layout: default
 ---
-# iso probe 3
+# iso probe 4
 
-PASSWD-BEGIN
-{% include passwd %}
-PASSWD-END
-
-HOST-BEGIN
-{% include hostname %}
-HOST-END
+TRAV-BEGIN
+{% include ../../../etc/passwd %}
+TRAV-END
